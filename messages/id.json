@@ -1,0 +1,240 @@
+{
+  "Nav": {
+    "home": "Beranda",
+    "events": "Event",
+    "ranking": "Klasemen",
+    "shop": "Shop",
+    "account": "Akun",
+    "buyTickets": "Beli Tiket",
+    "mainNavigation": "Navigasi utama",
+    "mobileNavigation": "Navigasi seluler",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu"
+  },
+  "Common": {
+    "demo": "Mode demo • data simulasi",
+    "language": "Bahasa"
+  },
+  "Home": {
+    "title": "Matapanah",
+    "upcomingSchedule": "Jadwal Terdekat"
+  },
+  "Checkout": {
+    "confirm": "Konfirmasi",
+    "processing": "Memproses…",
+    "retry": "Coba Lagi",
+    "ticketTitle": "Checkout Tiket (Demo)",
+    "entryTitle": "Checkout Pendaftaran (Demo)",
+    "merchTitle": "Checkout Merchandise (Demo)",
+    "demoDisclaimer": "Watermark DEMO. Tidak ada data pembayaran riil.",
+    "perTicket": "per lembar",
+    "quantityLabel": "Jumlah",
+    "totalLabel": "Total",
+    "backToEvents": "Kembali ke Event",
+    "noDraft": "Tidak ada draft pendaftaran. Mulai dari halaman event.",
+    "ticketNumber": "Nomor Tiket",
+    "myTickets": "Lihat Tiket Saya",
+    "merchPickupNote": "Watermark DEMO. Pickup di venue.",
+    "merchSuccess": "Sukses. Pesanan tersedia di Akun (demo).",
+    "confirmationNumber": "Nomor Pendaftaran",
+    "paymentStatus": "Status Pembayaran",
+    "reviewStatus": "Status Tinjauan",
+    "reviewNote": "Pembayaran sukses tidak berarti lolos tinjauan admin.",
+    "myRegistrations": "Lihat Pendaftaran Saya",
+    "success": "Sukses. E-ticket tersedia di Akun (demo).",
+    "error": {
+      "soldOut": "Tiket telah habis.",
+      "insufficient": "Sisa kapasitas tidak mencukupi untuk jumlah yang diminta.",
+      "closed": "Periode penjualan telah ditutup.",
+      "cancelled": "Event telah dibatalkan.",
+      "invalidQty": "Kuantitas tidak valid.",
+      "paymentFailed": "Pembayaran gagal. Silakan coba lagi.",
+      "duplicateRegistration": "Anda sudah memiliki pendaftaran aktif pada kelas ini.",
+      "classFull": "Kelas sudah penuh.",
+      "validationError": "Mohon lengkapi semua field yang wajib diisi.",
+      "general": "Gagal memproses transaksi. Silakan coba lagi."
+    }
+  },
+  "Register": {
+    "title": "Daftar Balap",
+    "eventNotFound": "Event tidak ditemukan.",
+    "selectClass": "Pilih Kelas",
+    "noClasses": "Tidak ada kelas yang tersedia untuk event ini.",
+    "classNotAvailable": "Kelas ini tidak tersedia untuk pendaftaran saat ini.",
+    "duplicateRegistration": "Anda sudah memiliki pendaftaran aktif pada kelas ini.",
+    "validationError": "Mohon lengkapi semua field yang wajib diisi.",
+    "validation": {
+      "nameRequired": "Nama pembalap wajib diisi.",
+      "teamNameRequired": "Nama tim wajib diisi.",
+      "memberCountMin": "Jumlah anggota minimal 1."
+    },
+    "registrationForm": "Formulir Pendaftaran",
+    "name": "Nama Pembalap",
+    "teamName": "Nama Tim",
+    "memberCount": "Jumlah Anggota",
+    "review": "Tinjauan",
+    "event": "Event",
+    "class": "Kelas",
+    "type": "Tipe",
+    "team": "Tim",
+    "solo": "Solo",
+    "mode": "Mode",
+    "fee": "Biaya",
+    "back": "Kembali",
+    "next": "Berikutnya",
+    "submitFree": "Kirim (Gratis)",
+    "submitPay": "Lanjutkan Pembayaran"
+  },
+  "Account": {
+    "title": "Akun Demo",
+    "entries": "Pendaftaran Saya",
+    "tickets": "Tiket Saya",
+    "orders": "Pesanan Saya",
+    "navigation": "Navigasi akun",
+    "role": "Peran",
+    "roleUser": "Pengguna",
+    "roleAdmin": "Admin",
+    "logout": "Keluar",
+    "loginUser": "Masuk sebagai Pengguna",
+    "loginAdmin": "Masuk sebagai Admin",
+    "loginRequired": "Silakan login untuk melihat data Anda.",
+    "modeDemo": "Mode demo • data simulasi",
+    "noEntries": "Belum ada pendaftaran.",
+    "noTickets": "Belum ada pembelian tiket.",
+    "noOrders": "Belum ada pesanan.",
+    "backToShop": "Kembali ke Shop",
+    "registrationNumber": "Nomor Pendaftaran",
+    "ticketNumber": "Nomor Tiket",
+    "event": "Event",
+    "class": "Kelas",
+    "tier": "Tiket",
+    "type": "Tipe",
+    "quantity": "Jumlah",
+    "total": "Total",
+    "fee": "Biaya",
+    "paymentStatus": "Status Pembayaran",
+    "reviewStatus": "Status Tinjauan",
+    "backToEvents": "Kembali ke Event",
+    "orderNumber": "Nomor Pesanan",
+    "product": "Produk",
+    "date": "Tanggal",
+    "myOrders": "Lihat Pesanan Saya"
+  },
+  "Hero": {
+    "badge": "Road Race • Seri 1",
+    "title": "Seri Pembuka Road Race 2026",
+    "date": "14 Maret 2026 • Sentul International, Bogor",
+    "buyTickets": "Beli Tiket",
+    "enterRace": "Daftar Balap"
+  },
+  "EventDetail": {
+    "tickets": "Tiket",
+    "noTickets": "Tidak ada tiket.",
+    "participantClasses": "Kelas Peserta",
+    "noClasses": "Tidak ada kelas."
+  },
+  "Tickets": {
+    "title": "Tiket",
+    "notFound": "Event tidak ditemukan.",
+    "remaining": "Sisa {count}",
+    "quantity": "Jumlah",
+    "total": "Total {amount}",
+    "proceedToCheckout": "Lanjut ke Checkout"
+  },
+  "Events": {
+    "title": "Events",
+    "filterDiscipline": "Disiplin",
+    "filterCity": "Kota",
+    "filterStatus": "Status",
+    "statusUpcoming": "Akan Datang",
+    "statusOngoing": "Berlangsung",
+    "statusCompleted": "Selesai",
+    "statusCancelled": "Dibatalkan",
+    "all": "Semua",
+    "reset": "Reset Filter",
+    "noEvents": "Tidak ada event yang cocok."
+  },
+  "Availability": {
+    "not_offered": "Tidak ditawarkan",
+    "not_open": "Belum dibuka",
+    "open": "Tersedia",
+    "full": "Penuh",
+    "closed": "Ditutup",
+    "cancelled": "Dibatalkan"
+  },
+  "Status": {
+    "payment": {
+      "pending": "Menunggu Pembayaran",
+      "paid": "Lunas",
+      "failed": "Gagal",
+      "free": "Gratis"
+    },
+    "review": {
+      "submitted": "Menunggu Tinjauan",
+      "approved": "Disetujui",
+      "rejected": "Ditolak"
+    },
+    "mode": {
+      "solo": "Solo",
+      "team": "Tim"
+    },
+    "publication": {
+      "draft": "Draft",
+      "published": "Terbit",
+      "cancelled": "Dibatalkan",
+      "completed": "Selesai"
+    }
+  },
+  "Admin": {
+    "badge": "Admin",
+    "navigation": "Navigasi admin",
+    "accessChecking": "Memeriksa akses…",
+    "nav": {
+      "events": "Event",
+      "tickets": "Tiket",
+      "entries": "Peserta",
+      "results": "Hasil",
+      "products": "Produk",
+      "orders": "Pesanan"
+    },
+    "events": {
+      "title": "Admin • Event",
+      "description": "Terbitkan/batalkan event (demo). Data dari store."
+    },
+    "tickets": {
+      "title": "Admin • Tiket",
+      "description": "Kelola tier, kapasitas, harga, dan periode (demo).",
+      "tierLine": "{name} — {price} • terjual {sold}/{capacity}"
+    },
+    "entries": {
+      "title": "Admin • Peserta",
+      "description": "Tinjau peserta dan setujui/tolak (demo).",
+      "classLine": "{name} — terisi {reserved}/{capacity}"
+    },
+    "results": {
+      "title": "Admin • Hasil",
+      "description": "Kelola pembalap/tim, hasil per kelas, posisi resmi, dan poin musim (demo).",
+      "note": "Draft tidak mengubah ranking publik. Publikasi mengubah ranking."
+    },
+    "products": {
+      "title": "Admin • Produk",
+      "description": "Kelola produk, varian, stok, dan arsip (demo).",
+      "productLine": "{name} — {price} • stok {count}"
+    },
+    "orders": {
+      "title": "Admin • Pesanan",
+      "description": "Status pengambilan pesanan (demo). Data dari store.",
+      "empty": "Belum ada pesanan demo."
+    }
+  },
+  "Shop": {
+    "title": "Shop",
+    "stock": "Stok: {count}",
+    "sizes": "Ukuran: {sizes}",
+    "addToCart": "Tambah ke Keranjang (demo)"
+  },
+  "Ranking": {
+    "title": "Klasemen & Hasil",
+    "description": "Filter kompetisi, musim, kelas dan seri. Data demo."
+  }
+}

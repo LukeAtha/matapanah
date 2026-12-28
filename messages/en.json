@@ -1,0 +1,240 @@
+{
+  "Nav": {
+    "home": "Home",
+    "events": "Events",
+    "ranking": "Standings",
+    "shop": "Shop",
+    "account": "Account",
+    "buyTickets": "Buy Tickets",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Common": {
+    "demo": "Demo mode • simulated data",
+    "language": "Language"
+  },
+  "Home": {
+    "title": "Matapanah",
+    "upcomingSchedule": "Upcoming Schedule"
+  },
+  "Checkout": {
+    "confirm": "Confirm",
+    "processing": "Processing…",
+    "retry": "Retry",
+    "ticketTitle": "Ticket Checkout (Demo)",
+    "entryTitle": "Entry Checkout (Demo)",
+    "merchTitle": "Merchandise Checkout (Demo)",
+    "demoDisclaimer": "DEMO watermark. No real payment data.",
+    "perTicket": "per ticket",
+    "quantityLabel": "Quantity",
+    "totalLabel": "Total",
+    "backToEvents": "Back to Events",
+    "noDraft": "No registration draft. Start from the event page.",
+    "ticketNumber": "Ticket Number",
+    "myTickets": "View My Tickets",
+    "merchPickupNote": "DEMO watermark. Pickup at venue.",
+    "merchSuccess": "Success. Order available in Account (demo).",
+    "confirmationNumber": "Registration Number",
+    "paymentStatus": "Payment Status",
+    "reviewStatus": "Review Status",
+    "reviewNote": "Successful payment does not mean passing admin review.",
+    "myRegistrations": "View My Registrations",
+    "success": "Success. E-ticket available in Account (demo).",
+    "error": {
+      "soldOut": "Tickets are sold out.",
+      "insufficient": "Insufficient remaining capacity for the requested quantity.",
+      "closed": "Sales period has closed.",
+      "cancelled": "Event has been cancelled.",
+      "invalidQty": "Invalid quantity.",
+      "paymentFailed": "Payment failed. Please try again.",
+      "duplicateRegistration": "You already have an active registration for this class.",
+      "classFull": "This class is full.",
+      "validationError": "Please complete all required fields.",
+      "general": "Failed to process transaction. Please try again."
+    }
+  },
+  "Register": {
+    "title": "Enter Race",
+    "eventNotFound": "Event not found.",
+    "selectClass": "Select Class",
+    "noClasses": "No classes available for registration for this event.",
+    "classNotAvailable": "This class is not available for registration at this time.",
+    "duplicateRegistration": "You already have an active registration for this class.",
+    "validationError": "Please complete all required fields.",
+    "validation": {
+      "nameRequired": "Racer name is required.",
+      "teamNameRequired": "Team name is required.",
+      "memberCountMin": "Number of members must be at least 1."
+    },
+    "registrationForm": "Registration Form",
+    "name": "Racer Name",
+    "teamName": "Team Name",
+    "memberCount": "Number of Members",
+    "review": "Review",
+    "event": "Event",
+    "class": "Class",
+    "type": "Type",
+    "team": "Team",
+    "solo": "Solo",
+    "mode": "Mode",
+    "fee": "Fee",
+    "back": "Back",
+    "next": "Next",
+    "submitFree": "Submit (Free)",
+    "submitPay": "Proceed to Payment"
+  },
+  "Account": {
+    "title": "Demo Account",
+    "entries": "My Registrations",
+    "tickets": "My Tickets",
+    "orders": "My Orders",
+    "navigation": "Account navigation",
+    "role": "Role",
+    "roleUser": "User",
+    "roleAdmin": "Admin",
+    "logout": "Log Out",
+    "loginUser": "Log In as User",
+    "loginAdmin": "Log In as Admin",
+    "loginRequired": "Please log in to view your data.",
+    "modeDemo": "Demo mode • simulated data",
+    "noEntries": "No registrations yet.",
+    "noTickets": "No ticket purchases yet.",
+    "noOrders": "No orders yet.",
+    "backToShop": "Back to Shop",
+    "registrationNumber": "Registration Number",
+    "ticketNumber": "Ticket Number",
+    "event": "Event",
+    "class": "Class",
+    "tier": "Tier",
+    "type": "Type",
+    "quantity": "Quantity",
+    "total": "Total",
+    "fee": "Fee",
+    "paymentStatus": "Payment Status",
+    "reviewStatus": "Review Status",
+    "backToEvents": "Back to Events",
+    "orderNumber": "Order Number",
+    "product": "Product",
+    "date": "Date",
+    "myOrders": "View My Orders"
+  },
+  "Hero": {
+    "badge": "Road Race • Series 1",
+    "title": "Road Race Opening Round 2026",
+    "date": "March 14, 2026 • Sentul International, Bogor",
+    "buyTickets": "Buy Tickets",
+    "enterRace": "Enter Race"
+  },
+  "EventDetail": {
+    "tickets": "Tickets",
+    "noTickets": "No tickets.",
+    "participantClasses": "Participant Classes",
+    "noClasses": "No classes."
+  },
+  "Tickets": {
+    "title": "Tickets",
+    "notFound": "Event not found.",
+    "remaining": "Remaining {count}",
+    "quantity": "Quantity",
+    "total": "Total {amount}",
+    "proceedToCheckout": "Proceed to Checkout"
+  },
+  "Events": {
+    "title": "Events",
+    "filterDiscipline": "Discipline",
+    "filterCity": "City",
+    "filterStatus": "Status",
+    "statusUpcoming": "Upcoming",
+    "statusOngoing": "Ongoing",
+    "statusCompleted": "Completed",
+    "statusCancelled": "Cancelled",
+    "all": "All",
+    "reset": "Reset Filters",
+    "noEvents": "No matching events."
+  },
+  "Availability": {
+    "not_offered": "Not offered",
+    "not_open": "Not open yet",
+    "open": "Available",
+    "full": "Full",
+    "closed": "Closed",
+    "cancelled": "Cancelled"
+  },
+  "Status": {
+    "payment": {
+      "pending": "Pending Payment",
+      "paid": "Paid",
+      "failed": "Failed",
+      "free": "Free"
+    },
+    "review": {
+      "submitted": "Pending Review",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "mode": {
+      "solo": "Solo",
+      "team": "Team"
+    },
+    "publication": {
+      "draft": "Draft",
+      "published": "Published",
+      "cancelled": "Cancelled",
+      "completed": "Completed"
+    }
+  },
+  "Admin": {
+    "badge": "Admin",
+    "navigation": "Admin navigation",
+    "accessChecking": "Checking access…",
+    "nav": {
+      "events": "Events",
+      "tickets": "Tickets",
+      "entries": "Entries",
+      "results": "Results",
+      "products": "Products",
+      "orders": "Orders"
+    },
+    "events": {
+      "title": "Admin • Events",
+      "description": "Publish/cancel events (demo). Data from store."
+    },
+    "tickets": {
+      "title": "Admin • Tickets",
+      "description": "Manage tiers, capacity, prices, and periods (demo).",
+      "tierLine": "{name} — {price} • sold {sold}/{capacity}"
+    },
+    "entries": {
+      "title": "Admin • Entries",
+      "description": "Review participants and approve/reject (demo).",
+      "classLine": "{name} — reserved {reserved}/{capacity}"
+    },
+    "results": {
+      "title": "Admin • Results",
+      "description": "Manage racers/teams, results per class, official positions, and season points (demo).",
+      "note": "Draft does not change public rankings. Publish changes rankings."
+    },
+    "products": {
+      "title": "Admin • Products",
+      "description": "Manage products, variants, stock, and archive (demo).",
+      "productLine": "{name} — {price} • stock {count}"
+    },
+    "orders": {
+      "title": "Admin • Orders",
+      "description": "Order pickup status (demo). Data from store.",
+      "empty": "No demo orders yet."
+    }
+  },
+  "Shop": {
+    "title": "Shop",
+    "stock": "Stock: {count}",
+    "sizes": "Sizes: {sizes}",
+    "addToCart": "Add to Cart (demo)"
+  },
+  "Ranking": {
+    "title": "Standings & Results",
+    "description": "Filter competition, season, class and round. Demo data."
+  }
+}

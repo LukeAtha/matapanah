@@ -1,0 +1,4 @@
+---
+description: Lanjutkan alur stabilisasi perbaikan satu masalah
+---
+Baca AGENTS.md, docs/STATE.md dan docs/FIXES.md. Identifikasi isu stabilisasi yang belum terselesaikan berdasarkan prioritas dan dependensi. Implementasikan tepat satu fix per eksekusi. Pertahankan arsitektur, desain, i18n dan fitur yang sudah berfungsi. Tambah regresi tes bila relevan. Jalankan npm run lint, npm run typecheck, npm test dan npm run build. Perbarui docs/FIXES.md dan docs/STATE.md dengan hasil aktual. Pertahankan nilai NEXT roadmap. Berhenti setelah satu fix. Jika tidak tersisa isu, laporkan stabilisasi selesai. Jawab dalam bahasa Indonesia.
