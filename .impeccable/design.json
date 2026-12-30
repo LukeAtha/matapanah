@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T02:10:00Z",
+  "title": "Design System: Matapanah",
+  "extensions": {
+    "colorMeta": {
+      "electric-pit-lime": {
+        "role": "primary",
+        "displayName": "Electric Pit-Lane Lime",
+        "canonical": "#09AA9E",
+        "tonalRamp": [
+          "#061c02",
+          "#0d3805",
+          "#155708",
+          "#1e7a0c",
+          "#0b7269",
+          "#09aa9e",
+          "#7eff66",
+          "#c9ffbf"
+        ]
+      },
+      "electric-pit-lime-hover": {
+        "role": "primary-hover",
+        "displayName": "Electric Pit-Lane Lime Hover",
+        "canonical": "#0B7269",
+        "tonalRamp": [
+          "#051700",
+          "#0b2e00",
+          "#124a00",
+          "#1a6900",
+          "#208c00",
+          "#0b7269",
+          "#66e047",
+          "#b8f5a8"
+        ]
+      },
+      "asphalt-obsidian": {
+        "role": "neutral-bg",
+        "displayName": "Asphalt Obsidian",
+        "canonical": "#050505",
+        "tonalRamp": [
+          "#050505",
+          "#0d0d0d",
+          "#161616",
+          "#292929",
+          "#52525b",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f5f5f5"
+        ]
+      },
+      "paddock-slate": {
+        "role": "neutral-bg-secondary",
+        "displayName": "Paddock Slate",
+        "canonical": "#0D0D0D",
+        "tonalRamp": [
+          "#050505",
+          "#0d0d0d",
+          "#161616",
+          "#292929",
+          "#52525b",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f5f5f5"
+        ]
+      },
+      "carbon-surface": {
+        "role": "neutral-surface",
+        "displayName": "Carbon Surface",
+        "canonical": "#161616",
+        "tonalRamp": [
+          "#050505",
+          "#0d0d0d",
+          "#161616",
+          "#292929",
+          "#52525b",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f5f5f5"
+        ]
+      },
+      "chassis-border": {
+        "role": "neutral-border",
+        "displayName": "Chassis Border",
+        "canonical": "#292929",
+        "tonalRamp": [
+          "#050505",
+          "#0d0d0d",
+          "#161616",
+          "#292929",
+          "#52525b",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f5f5f5"
+        ]
+      },
+      "grid-white": {
+        "role": "neutral-text-primary",
+        "displayName": "Grid White",
+        "canonical": "#F5F5F5",
+        "tonalRamp": [
+          "#050505",
+          "#0d0d0d",
+          "#161616",
+          "#292929",
+          "#52525b",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f5f5f5"
+        ]
+      },
+      "telemetry-ash": {
+        "role": "neutral-text-secondary",
+        "displayName": "Telemetry Ash",
+        "canonical": "#A1A1AA",
+        "tonalRamp": [
+          "#050505",
+          "#0d0d0d",
+          "#161616",
+          "#292929",
+          "#52525b",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#f5f5f5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Judul besar Hero halaman utama."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Judul seksi beranda dan judul halaman."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Judul kartu event dan produk."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraf deskripsi, navigasi, dan formulir."
+      },
+      "numeric": {
+        "displayName": "Numeric",
+        "purpose": "Tanggal besar, posisi klasemen, poin, dan harga IDR."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "hero-entrance",
+        "value": "y: 24 -> 0, opacity: 0 -> 1, 0.5s power2.out (prefers-reduced-motion: no-preference)",
+        "purpose": "Animasi masuk Hero yang menghormati preferensi reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "360px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Tombol aksi utama untuk beli tiket, daftar balap, dan konfirmasi transaksi.",
+      "html": "<button class=\"ds-btn-primary\">Beli Tiket</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 16px; border-radius: 4px; background: #09AA9E; color: #050505; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 600; border: none; cursor: pointer; transition: background-color 0.15s ease; } .ds-btn-primary:hover { background: #0B7269; } .ds-btn-primary:focus-visible { outline: 2px solid #09AA9E; outline-offset: 2px; } .ds-btn-primary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Tombol aksi sekunder untuk navigasi alternatif dan ulangi transaksi.",
+      "html": "<button class=\"ds-btn-outline\">Daftar Balap</button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 16px; border-radius: 4px; background: #050505; color: #F5F5F5; border: 1px solid #292929; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: border-color 0.15s ease, color 0.15s ease; } .ds-btn-outline:hover { border-color: #09AA9E; color: #09AA9E; } .ds-btn-outline:focus-visible { outline: 2px solid #09AA9E; outline-offset: 2px; } .ds-btn-outline:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Event Card",
+      "kind": "card",
+      "refersTo": "card-surface",
+      "description": "Kartu kalender race dengan tanggal tabular, status siklus hidup, dan lokasi.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-top\"><span class=\"ds-card-num\">14 MAR</span><span class=\"ds-badge\">Selesai</span></div><div class=\"ds-card-title\">Seri Pembuka Road Race 2026</div><div class=\"ds-card-meta\">Bogor • 14 Mar 2026, 08.00</div></div>",
+      "css": ".ds-card { background: #161616; color: #F5F5F5; border: 1px solid #292929; border-radius: 4px; padding: 24px; transition: border-color 0.15s ease; } .ds-card:hover { border-color: #09AA9E; } .ds-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; } .ds-card-num { font-family: Rajdhani, system-ui, sans-serif; font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; } .ds-badge { border: 1px solid #292929; background: #0D0D0D; color: #A1A1AA; padding: 4px 10px; border-radius: 4px; font-size: 12px; } .ds-card-title { font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 700; font-style: italic; text-transform: uppercase; } .ds-card-meta { margin-top: 12px; padding-top: 12px; border-top: 1px solid #292929; color: #A1A1AA; font-size: 14px; }"
+    },
+    {
+      "name": "Status Chip",
+      "kind": "chip",
+      "refersTo": "card-surface",
+      "description": "Penanda status aktif atau selesai berbasis token siklus hidup.",
+      "html": "<span class=\"ds-chip-active\">Akan Datang</span>",
+      "css": ".ds-chip-active { display: inline-flex; align-items: center; border: 1px solid #09AA9E; background: #050505; color: #09AA9E; border-radius: 4px; padding: 4px 10px; font-size: 12px; font-weight: 500; }"
+    },
+    {
+      "name": "Locale Select",
+      "kind": "input",
+      "refersTo": "card-surface",
+      "description": "Pemilih bahasa header ID/EN dengan tinggi sentuh minimum 44px.",
+      "html": "<select class=\"ds-select\" aria-label=\"Bahasa\"><option>ID</option><option>EN</option></select>",
+      "css": ".ds-select { min-height: 44px; border-radius: 4px; border: 1px solid #292929; background: #161616; color: #F5F5F5; padding: 8px 12px; font-size: 14px; } .ds-select:focus-visible { outline: 2px solid #09AA9E; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Paddock Grid",
+    "overview": "Matapanah mengusung bahasa visual paddock balap yang tegas, industrial, dan editorial penuh presisi. Permukaan gelap menyerupai aspal lintasan malam memberi ruang penuh bagi tipografi balap berkecepatan tinggi, data jadwal, dan angka klasemen untuk terbaca dalam sekejap tanpa gangguan dekorasi.\n\nSeluruh antarmuka menolak estetika dasbor generik, kartu membulat berlebihan, gradien ungu/biru, maupun efek kaca (glassmorphism). Setiap garis pemisah, jarak kelipatan 8px, dan sorotan hijau elektrik hadir untuk memandu keputusan nyata penonton maupun pembalap.",
+    "keyCharacteristics": [
+      "Kontras tinggi gelap-terang dengan satu aksen fungsional hijau elektrik.",
+      "Tipografi display padat (Anton & Barlow Condensed) dipadukan angka tabular (Rajdhani).",
+      "Hierarki datar berbasis perbedaan permukaan tonal dan garis batas 1px yang tajam.",
+      "Target sentuh minimum 44px dan dukungan reduced motion di seluruh alur."
+    ],
+    "rules": [
+      {
+        "name": "The Single-Signal Rule",
+        "body": "Gunakan Electric Pit-Lane Lime hanya untuk aksi utama, status aktif, dan fokus keyboard agar sinyal visual tidak tumpul.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do gunakan variabel token --mp-* dan skala font next/font/google yang terpasang di globals.css dan layout.tsx.",
+      "Do pertahankan tinggi minimum 44px pada semua tombol, tautan navigasi, dan <select> di desktop maupun mobile.",
+      "Do pertahankan satu landmark <main id=\"main-content\"> per halaman serta ring :focus-visible #09AA9E.",
+      "Do tandai seluruh data contoh dengan label demo yang jujur dalam bahasa id dan en."
+    ],
+    "donts": [
+      "Don't tambahkan shadow dekoratif, gradien neon, sudut membulat besar, atau warna ungu/biru.",
+      "Don't buat kartu bersarang atau widget gaya dashboard pada halaman publik.",
+      "Don't gunakan font sistem (Arial) atau elemen teks hardcode tanpa kamus next-intl."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "e092cd355d77f1013290e0b196406d37896b3cef9985dec659532aea855c8ec4"
+  }
+}

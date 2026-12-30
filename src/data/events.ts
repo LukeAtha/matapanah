@@ -12,19 +12,19 @@ const mkSession = (id: string, label: { id: string; en: string }, start: string,
 
 export const events: Event[] = [
   {
-    id: 'e1', slug: 'seri-pembuka-road-race-2026', title: { id: 'Seri Pembuka Road Race 2026', en: 'Road Race Opening Round 2026' },
+    id: 'e1', slug: 'seri-pembuka-road-race-2026', title: { id: 'Seri Pembuka Road Race 2027', en: 'Road Race Opening Round 2027' },
     description: { id: 'Pembuka musim.', en: 'Season opener.' }, disciplineIds: ['road-race'],
     venue: 'Sentul International', city: 'Bogor', timezone: 'Asia/Jakarta',
-    startAt: '2026-03-14T08:00:00+07:00', endAt: '2026-03-14T17:00:00+07:00',
-    sessions: [mkSession('s1', { id: 'Latihan', en: 'Practice' }, '2026-03-14T08:00:00+07:00', '2026-03-14T10:00:00+07:00')],
+    startAt: '2027-03-14T08:00:00+07:00', endAt: '2027-03-14T17:00:00+07:00',
+    sessions: [mkSession('s1', { id: 'Latihan', en: 'Practice' }, '2027-03-14T08:00:00+07:00', '2027-03-14T10:00:00+07:00')],
     publicationStatus: 'published', executionStatus: 'upcoming',
-    registrationOpensAt: '2026-02-01T00:00:00+07:00', registrationClosesAt: '2026-03-10T23:59:59+07:00',
+    registrationOpensAt: '2026-02-01T00:00:00+07:00', registrationClosesAt: '2027-03-10T23:59:59+07:00',
   },
   {
     id: 'e2', slug: 'drag-bike-night-2026', title: { id: 'Drag Bike Night', en: 'Drag Bike Night' },
     description: { id: 'Balap malam.', en: 'Night race.' }, disciplineIds: ['drag-bike'],
     venue: 'Jl. Gatot Subroto', city: 'Jakarta', timezone: 'Asia/Jakarta',
-    startAt: '2026-04-04T18:00:00+07:00', endAt: '2026-04-04T23:00:00+07:00',
+    startAt: '2027-04-04T18:00:00+07:00', endAt: '2027-04-04T23:00:00+07:00',
     sessions: [], publicationStatus: 'published', executionStatus: 'upcoming',
   },
   {
@@ -58,16 +58,24 @@ export const events: Event[] = [
 ];
 
 export const ticketTiers: TicketTier[] = [
-  { id: 't1', eventId: 'e1', name: { id: 'Tribun', en: 'Grandstand' }, priceIDR: 150000, capacity: 100, sold: 100, opensAt: '2026-02-01T00:00:00+07:00', closesAt: '2026-03-10T23:59:59+07:00' },
-  { id: 't2', eventId: 'e1', name: { id: 'VIP', en: 'VIP' }, priceIDR: 500000, capacity: 20, sold: 5, opensAt: '2026-02-01T00:00:00+07:00', closesAt: '2026-03-10T23:59:59+07:00' },
-  { id: 't3', eventId: 'e2', name: { id: 'Umum', en: 'General' }, priceIDR: 75000, capacity: 200, sold: 10, opensAt: '2026-03-01T00:00:00+07:00', closesAt: '2026-04-03T23:59:59+07:00' },
+  { id: 't1', eventId: 'e1', name: { id: 'Tribun', en: 'Grandstand' }, priceIDR: 150000, capacity: 100, sold: 100, opensAt: '2026-02-01T00:00:00+07:00', closesAt: '2027-03-10T23:59:59+07:00' },
+  { id: 't2', eventId: 'e1', name: { id: 'VIP', en: 'VIP' }, priceIDR: 500000, capacity: 20, sold: 5, opensAt: '2026-02-01T00:00:00+07:00', closesAt: '2027-03-10T23:59:59+07:00' },
+  { id: 't3', eventId: 'e2', name: { id: 'Umum', en: 'General' }, priceIDR: 75000, capacity: 200, sold: 10, opensAt: '2026-03-01T00:00:00+07:00', closesAt: '2027-04-03T23:59:59+07:00' },
 ];
 
 export const entryClasses: EntryClass[] = [
-  { id: 'c1', eventId: 'e1', disciplineId: 'road-race', label: { id: 'Kelas 150cc', en: '150cc Class' }, feeIDR: 250000, capacity: 30, reserved: 5, opensAt: '2026-02-01T00:00:00+07:00', closesAt: '2026-03-10T23:59:59+07:00', mode: 'solo', fields: ['startNumber', 'vehicle'], requirements: { id: 'SIM C', en: 'License C' } },
-  { id: 'c2', eventId: 'e1', disciplineId: 'road-race', label: { id: 'Kelas Tim', en: 'Team Class' }, feeIDR: 0, capacity: 10, reserved: 0, opensAt: '2026-02-01T00:00:00+07:00', closesAt: '2026-03-10T23:59:59+07:00', mode: 'team', fields: ['teamName', 'memberCount'], requirements: { id: 'Gratis', en: 'Free' } },
-  { id: 'c3', eventId: 'e2', disciplineId: 'drag-bike', label: { id: 'Open 250cc', en: 'Open 250cc' }, feeIDR: 300000, capacity: 16, reserved: 16, opensAt: '2026-03-01T00:00:00+07:00', closesAt: '2026-04-03T23:59:59+07:00', mode: 'solo', fields: ['startNumber'], requirements: { id: '-', en: '-' } },
+  { id: 'c1', eventId: 'e1', disciplineId: 'road-race', label: { id: 'Kelas 150cc', en: '150cc Class' }, feeIDR: 250000, capacity: 30, reserved: 5, opensAt: '2026-02-01T00:00:00+07:00', closesAt: '2027-03-10T23:59:59+07:00', mode: 'solo', fields: ['startNumber', 'vehicle'], requirements: { id: 'SIM C', en: 'License C' } },
+  { id: 'c2', eventId: 'e1', disciplineId: 'road-race', label: { id: 'Kelas Tim', en: 'Team Class' }, feeIDR: 0, capacity: 10, reserved: 0, opensAt: '2026-02-01T00:00:00+07:00', closesAt: '2027-03-10T23:59:59+07:00', mode: 'team', fields: ['teamName', 'memberCount'], requirements: { id: 'Gratis', en: 'Free' } },
+  { id: 'c3', eventId: 'e2', disciplineId: 'drag-bike', label: { id: 'Open 250cc', en: 'Open 250cc' }, feeIDR: 300000, capacity: 16, reserved: 16, opensAt: '2026-03-01T00:00:00+07:00', closesAt: '2027-04-03T23:59:59+07:00', mode: 'solo', fields: ['startNumber'], requirements: { id: '-', en: '-' } },
 ];
+
+export const EVENT_IMAGES: Record<string, string> = {
+  e1: '/images/rider-4.jpg',
+  e2: '/images/rider-1.jpg',
+  e3: '/images/rider-2.jpg',
+  e4: '/images/rider-3.jpg',
+  e5: '/images/hero-1.jpg',
+};
 
 export function getEventBySlug(slug: string) { return events.find((e) => e.slug === slug); }
 export function getEventById(id: string) { return events.find((e) => e.id === id); }

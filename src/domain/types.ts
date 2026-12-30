@@ -89,6 +89,7 @@ export type Order = {
   productId: string;
   userId: string;
   quantity: number;
+  size?: string;
   totalIDR: number;
   status: OrderStatus;
   createdAt: string;

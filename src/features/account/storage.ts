@@ -1,6 +1,6 @@
 export const DEMO_STORAGE_VERSION = 'mp_demo_v2';
 
-export type DemoStorageKey = 'user' | 'registrations' | 'tickets' | 'orders';
+export type DemoStorageKey = 'user' | 'registrations' | 'tickets' | 'orders' | 'cart';
 
 function storageKey(key: DemoStorageKey): string {
   return `${DEMO_STORAGE_VERSION}:${key}`;

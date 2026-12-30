@@ -136,15 +136,20 @@ export default function CheckoutEntryPage() {
 
   if (!draft) {
     return (
-      <main className="mx-auto max-w-[1280px] px-4 py-12 md:px-6 xl:px-12">
-        <h1 className="text-3xl font-bold italic uppercase">{t('entryTitle')}</h1>
-        <p className="mt-2 text-[#B3B3B3]">{t('noDraft')}</p>
-        <p className="mt-4">
-          <Link href="/events" className="text-[#39FF14]">
+      <div className="mx-auto max-w-[1280px] px-4 py-12 md:px-6 xl:px-12">
+        <h1 className="font-[Barlow_Condensed] text-3xl font-bold italic uppercase text-[#F5F5F5]">
+          {t('entryTitle')}
+        </h1>
+        <div className="mt-6 max-w-md rounded border border-[#292929] bg-[#161616] p-6">
+          <p className="text-[#A1A1AA]">{t('noDraft')}</p>
+          <Link
+            href="/events"
+            className="mt-4 inline-flex min-h-[44px] items-center rounded bg-[#09AA9E] px-4 py-2 text-sm font-semibold text-black hover:bg-[#0B7269]"
+          >
             {t('backToEvents')}
           </Link>
-        </p>
-      </main>
+        </div>
+      </div>
     );
   }
 
@@ -152,11 +157,11 @@ export default function CheckoutEntryPage() {
   const className = cls ? cls.label[locale] : draft.classId;
 
   return (
-    <main className="mx-auto max-w-[1280px] px-4 py-12 md:px-6 xl:px-12">
+    <div className="mx-auto max-w-[1280px] px-4 py-12 md:px-6 xl:px-12">
       <h1 className="text-3xl font-bold italic uppercase">{t('entryTitle')}</h1>
-      <p className="mt-2 text-[#B3B3B3]">{t('demoDisclaimer')}</p>
+      <p className="mt-2 text-[#A1A1AA]">{t('demoDisclaimer')}</p>
 
-      <div className="mt-6 space-y-2 text-sm text-[#B3B3B3]">
+      <div className="mt-6 space-y-2 text-sm text-[#A1A1AA]">
         <p>{tr('event')}: {eventName}</p>
         <p>{tr('class')}: {className}</p>
         <p>{tr('type')}: {tStatus(`mode.${draft.mode}`)}</p>
@@ -164,12 +169,18 @@ export default function CheckoutEntryPage() {
       </div>
 
       <div className="mt-6 space-y-3">
-        <Button
-          onClick={confirm}
-          disabled={payStatus !== 'idle'}
-        >
-          {payStatus === 'pending' ? t('processing') : t('confirm')}
-        </Button>
+        {!registration && (
+          !user ? (
+            <Button onClick={() => login('user')}>{t('loginPrompt')}</Button>
+          ) : (
+            <Button
+              onClick={confirm}
+              disabled={payStatus !== 'idle'}
+            >
+              {payStatus === 'pending' ? t('processing') : t('confirm')}
+            </Button>
+          )
+        )}
         {payStatus === 'failed' && (
           <button
             onClick={() => {
@@ -194,19 +205,28 @@ export default function CheckoutEntryPage() {
       </div>
 
       {registration && (
-        <div className="mt-6 rounded border border-[#303030] p-4">
+        <div className="mt-6 rounded border border-[#292929] p-4">
           <h2 className="text-xl font-bold">{t('confirmationNumber')}</h2>
           <p className="font-mono text-lg">{registration.registrationNumber}</p>
           <p>{t('paymentStatus')}: {tStatus(`payment.${registration.paymentStatus}`)}</p>
           <p>{t('reviewStatus')}: {tStatus(`review.${registration.reviewStatus}`)}</p>
-          <p className="mt-2 text-xs text-[#B3B3B3]">{t('reviewNote')}</p>
-          <p className="mt-4">
-            <Link href="/account/entries" className="text-[#39FF14]">
+          <p className="mt-2 text-xs text-[#A1A1AA]">{t('reviewNote')}</p>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <Link
+              href="/account/entries"
+              className="inline-flex min-h-[44px] items-center rounded-sm bg-[#09AA9E] px-4 py-2 text-xs font-bold uppercase tracking-wider text-black hover:bg-[#0B7269]"
+            >
               {t('myRegistrations')}
             </Link>
-          </p>
+            <Link
+              href="/events"
+              className="inline-flex min-h-[44px] items-center rounded-sm border border-[#292929] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#F5F5F5] hover:border-[#09AA9E]"
+            >
+              {t('continueBrowsing')}
+            </Link>
+          </div>
         </div>
       )}
-    </main>
+    </div>
   );
 }

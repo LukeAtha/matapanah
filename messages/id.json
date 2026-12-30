@@ -9,24 +9,43 @@
     "mainNavigation": "Navigasi utama",
     "mobileNavigation": "Navigasi seluler",
     "openMenu": "Buka menu",
-    "closeMenu": "Tutup menu"
+    "closeMenu": "Tutup menu",
+    "cart": "Keranjang"
   },
   "Common": {
-    "demo": "Mode demo • data simulasi",
-    "language": "Bahasa"
+    "demo": "",
+    "eoContact": "eo@matapanah.id",
+    "eoLocation": "Jakarta, Indonesia",
+    "footerTagline": "Platform jadwal balap, tiket penonton, pendaftaran peserta, dan klasemen motorsport multi-disiplin.",
+    "footerPages": "Halaman",
+    "footerDisciplines": "Disiplin",
+    "footerSocial": "Kanal Resmi",
+    "footerContact": "Kontak",
+    "adminLink": "Panel Admin",
+    "copyright": "© 2027 Matapanah. Seluruh hak cipta dilindungi.",
+    "language": "Bahasa",
+    "skipToContent": "Langsung ke konten utama"
   },
   "Home": {
     "title": "Matapanah",
-    "upcomingSchedule": "Jadwal Terdekat"
+    "upcomingSchedule": "Jadwal & Event",
+    "featuredRiders": "Pembalap Unggulan",
+    "standingsTitle": "Klasemen",
+    "standingsViewAll": "Lihat Semua",
+    "standingsPoints": "{points} Poin",
+    "merchTitle": "Merchandise",
+    "merchViewAll": "Lihat Semua",
+    "viewProduct": "Lihat Detail",
+    "viewEvent": "Lihat Event"
   },
   "Checkout": {
     "confirm": "Konfirmasi",
     "processing": "Memproses…",
     "retry": "Coba Lagi",
-    "ticketTitle": "Checkout Tiket (Demo)",
-    "entryTitle": "Checkout Pendaftaran (Demo)",
-    "merchTitle": "Checkout Merchandise (Demo)",
-    "demoDisclaimer": "Watermark DEMO. Tidak ada data pembayaran riil.",
+    "ticketTitle": "Checkout Tiket",
+    "entryTitle": "Checkout Pendaftaran",
+    "merchTitle": "Checkout Merchandise",
+    "demoDisclaimer": "Periksa kembali detail pesanan Anda sebelum konfirmasi.",
     "perTicket": "per lembar",
     "quantityLabel": "Jumlah",
     "totalLabel": "Total",
@@ -34,14 +53,18 @@
     "noDraft": "Tidak ada draft pendaftaran. Mulai dari halaman event.",
     "ticketNumber": "Nomor Tiket",
     "myTickets": "Lihat Tiket Saya",
-    "merchPickupNote": "Watermark DEMO. Pickup di venue.",
-    "merchSuccess": "Sukses. Pesanan tersedia di Akun (demo).",
+    "printTicket": "Cetak / Simpan",
+    "merchPickupNote": "Pengambilan pesanan di venue event.",
+    "merchSuccess": "Sukses. Pesanan tersedia di Akun.",
+    "loginPrompt": "Masuk sebagai Pengguna untuk Melanjutkan",
+    "continueBrowsing": "Lihat Event Lain",
+    "continueShopping": "Kembali ke Shop",
     "confirmationNumber": "Nomor Pendaftaran",
     "paymentStatus": "Status Pembayaran",
     "reviewStatus": "Status Tinjauan",
     "reviewNote": "Pembayaran sukses tidak berarti lolos tinjauan admin.",
     "myRegistrations": "Lihat Pendaftaran Saya",
-    "success": "Sukses. E-ticket tersedia di Akun (demo).",
+    "success": "Sukses. E-ticket tersedia di Akun.",
     "error": {
       "soldOut": "Tiket telah habis.",
       "insufficient": "Sisa kapasitas tidak mencukupi untuk jumlah yang diminta.",
@@ -70,8 +93,15 @@
     },
     "registrationForm": "Formulir Pendaftaran",
     "name": "Nama Pembalap",
+    "startNumber": "Nomor Start",
+    "vehicle": "Kendaraan / Motor",
     "teamName": "Nama Tim",
     "memberCount": "Jumlah Anggota",
+    "stepSelect": "1/3 Pilih Kelas",
+    "stepForm": "2/3 Isi Data",
+    "stepReview": "3/3 Tinjauan",
+    "prerequisiteConfirm": "Saya memenuhi persyaratan kelas ini.",
+    "prerequisiteRequired": "Harap centang konfirmasi persyaratan kelas.",
     "review": "Tinjauan",
     "event": "Event",
     "class": "Kelas",
@@ -86,7 +116,7 @@
     "submitPay": "Lanjutkan Pembayaran"
   },
   "Account": {
-    "title": "Akun Demo",
+    "title": "Akun",
     "entries": "Pendaftaran Saya",
     "tickets": "Tiket Saya",
     "orders": "Pesanan Saya",
@@ -98,7 +128,7 @@
     "loginUser": "Masuk sebagai Pengguna",
     "loginAdmin": "Masuk sebagai Admin",
     "loginRequired": "Silakan login untuk melihat data Anda.",
-    "modeDemo": "Mode demo • data simulasi",
+    "modeDemo": "",
     "noEntries": "Belum ada pendaftaran.",
     "noTickets": "Belum ada pembelian tiket.",
     "noOrders": "Belum ada pesanan.",
@@ -118,12 +148,16 @@
     "orderNumber": "Nomor Pesanan",
     "product": "Produk",
     "date": "Tanggal",
-    "myOrders": "Lihat Pesanan Saya"
+    "myOrders": "Lihat Pesanan Saya",
+    "resetDemo": "Reset Data Lokal",
+    "resetConfirm": "Yakin ingin menghapus seluruh data tiket, pendaftaran, keranjang, dan pesanan lokal?"
   },
   "Hero": {
     "badge": "Road Race • Seri 1",
-    "title": "Seri Pembuka Road Race 2026",
-    "date": "14 Maret 2026 • Sentul International, Bogor",
+    "title": "Seri Pembuka Road Race 2027",
+    "date": "14 Maret 2027 • Sentul International, Bogor",
+    "daysToRace": "H-{days} Menuju Balapan",
+    "vipRemaining": "VIP Tersisa {remaining}/{capacity}",
     "buyTickets": "Beli Tiket",
     "enterRace": "Daftar Balap"
   },
@@ -131,7 +165,14 @@
     "tickets": "Tiket",
     "noTickets": "Tidak ada tiket.",
     "participantClasses": "Kelas Peserta",
-    "noClasses": "Tidak ada kelas."
+    "noClasses": "Tidak ada kelas.",
+    "remainingQuota": "{remaining}/{capacity} tersisa",
+    "salesCloses": "Tutup {date}",
+    "sessionsTitle": "Jadwal Sesi",
+    "techInfoTitle": "Informasi Teknis",
+    "paddockInfo": "Area paddock dibuka 06:00 waktu lokal.",
+    "gateInfo": "Gerbang penonton dibuka 07:00 waktu lokal.",
+    "docsInfo": "Peserta wajib membawa identitas & lisensi sesuai kelas."
   },
   "Tickets": {
     "title": "Tiket",
@@ -139,19 +180,29 @@
     "remaining": "Sisa {count}",
     "quantity": "Jumlah",
     "total": "Total {amount}",
-    "proceedToCheckout": "Lanjut ke Checkout"
+    "proceedToCheckout": "Lanjut ke Checkout",
+    "closedBanner": "Penjualan tiket untuk event ini sudah ditutup atau habis.",
+    "browseOtherEvents": "Lihat Event Aktif Lainnya",
+    "maxNote": "Maksimal sesuai sisa kapasitas per transaksi.",
+    "perkGeneral": "Akses area penonton umum / tribun.",
+    "perkVip": "Akses tribun utama, area paddock, dan jalur pit."
   },
   "Events": {
     "title": "Events",
     "filterDiscipline": "Disiplin",
     "filterCity": "Kota",
     "filterStatus": "Status",
+    "sortLabel": "Urutkan",
+    "sortNearest": "Terdekat",
+    "sortLatest": "Terbaru",
+    "showingCount": "Menampilkan {shown} dari {total} event",
     "statusUpcoming": "Akan Datang",
     "statusOngoing": "Berlangsung",
     "statusCompleted": "Selesai",
     "statusCancelled": "Dibatalkan",
     "all": "Semua",
     "reset": "Reset Filter",
+    "searchPlaceholder": "Cari event atau kota…",
     "noEvents": "Tidak ada event yang cocok."
   },
   "Availability": {
@@ -199,42 +250,60 @@
     },
     "events": {
       "title": "Admin • Event",
-      "description": "Terbitkan/batalkan event (demo). Data dari store."
+      "description": "Terbitkan atau batalkan event.",
+      "publishAction": "Terbitkan",
+      "cancelAction": "Batalkan"
     },
     "tickets": {
       "title": "Admin • Tiket",
-      "description": "Kelola tier, kapasitas, harga, dan periode (demo).",
+      "description": "Kelola tier, kapasitas, harga, dan periode.",
       "tierLine": "{name} — {price} • terjual {sold}/{capacity}"
     },
     "entries": {
       "title": "Admin • Peserta",
-      "description": "Tinjau peserta dan setujui/tolak (demo).",
+      "description": "Tinjau peserta dan setujui atau tolak.",
       "classLine": "{name} — terisi {reserved}/{capacity}"
     },
     "results": {
       "title": "Admin • Hasil",
-      "description": "Kelola pembalap/tim, hasil per kelas, posisi resmi, dan poin musim (demo).",
-      "note": "Draft tidak mengubah ranking publik. Publikasi mengubah ranking."
+      "description": "Kelola pembalap/tim, hasil per kelas, posisi resmi, dan poin musim.",
+      "note": "Draft tidak mengubah ranking publik. Publikasi mengubah ranking.",
+      "pointsLabel": "Poin"
     },
     "products": {
       "title": "Admin • Produk",
-      "description": "Kelola produk, varian, stok, dan arsip (demo).",
-      "productLine": "{name} — {price} • stok {count}"
+      "description": "Kelola produk, varian, stok, dan arsip.",
+      "productLine": "{name} — {price} • stok {count}",
+      "stockLabel": "Stok"
     },
     "orders": {
       "title": "Admin • Pesanan",
-      "description": "Status pengambilan pesanan (demo). Data dari store.",
-      "empty": "Belum ada pesanan demo."
+      "description": "Status pengambilan pesanan.",
+      "empty": "Belum ada pesanan."
     }
   },
   "Shop": {
     "title": "Shop",
     "stock": "Stok: {count}",
     "sizes": "Ukuran: {sizes}",
-    "addToCart": "Tambah ke Keranjang (demo)"
+    "addToCart": "Tambah ke Keranjang",
+    "addedToCart": "Ditambahkan ke keranjang.",
+    "viewCart": "Buka Keranjang",
+    "removeItem": "Hapus",
+    "emptyCart": "Keranjang masih kosong.",
+    "searchPlaceholder": "Cari produk…",
+    "noProducts": "Tidak ada produk yang cocok.",
+    "pickupNote": "Pengambilan pesanan di booth merchandise venue event.",
+    "sizeChartLabel": "Panduan Ukuran"
   },
   "Ranking": {
     "title": "Klasemen & Hasil",
-    "description": "Filter kompetisi, musim, kelas dan seri. Data demo."
+    "description": "Klasemen sementara per kelas.",
+    "divisionLabel": "Kelas",
+    "posCol": "Pos",
+    "racerCol": "Pembalap",
+    "teamCol": "Tim",
+    "ptsCol": "Poin",
+    "sessionResultsEmpty": "Belum ada catatan waktu sesi untuk event ini."
   }
 }

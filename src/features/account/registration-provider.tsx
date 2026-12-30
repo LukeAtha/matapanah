@@ -1,7 +1,7 @@
 'use client';
 
 import { createContext, useContext, useCallback, useRef, useState, useEffect } from 'react';
-import type { EntryMode, Registration } from '@/domain/types';
+import type { EntryMode, Registration, ReviewStatus } from '@/domain/types';
 import type {
   EntryPaymentOutcome,
   EntryRegistrationResult,
@@ -29,6 +29,7 @@ interface RegistrationContextValue {
   setDraft: (draft: RegistrationDraft | null) => void;
   registrations: Registration[];
   submitRegistration: (input: SubmitEntryRegistrationInput) => EntryRegistrationResult;
+  updateReviewStatus: (registrationNumber: string, reviewStatus: ReviewStatus) => void;
   getUserRegistrations: (userId: string) => Registration[];
 }
 
@@ -85,6 +86,19 @@ export function RegistrationProvider({ children }: { children: React.ReactNode }
     [registrations],
   );
 
+  const updateReviewStatus = useCallback(
+    (registrationNumber: string, reviewStatus: ReviewStatus) => {
+      setRegistrations((prev) => {
+        const next = prev.map((r) =>
+          r.registrationNumber === registrationNumber ? { ...r, reviewStatus } : r,
+        );
+        registrationsRef.current = next;
+        return next;
+      });
+    },
+    [],
+  );
+
   return (
     <RegistrationContext.Provider
       value={{
@@ -92,6 +106,7 @@ export function RegistrationProvider({ children }: { children: React.ReactNode }
         setDraft,
         registrations,
         submitRegistration,
+        updateReviewStatus,
         getUserRegistrations,
       }}
     >

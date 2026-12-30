@@ -1,6 +1,6 @@
 'use client';
 
-import { createContext, useContext, useEffect, useState, useCallback } from 'react';
+import { createContext, useContext, useEffect, useState, useCallback, Fragment } from 'react';
 import {
   readDemoStorage,
   removeDemoStorage,
@@ -15,6 +15,7 @@ type StoredUser = { role: Role; userId: string };
 
 const DemoContext = createContext<{
   user: DemoUser | null;
+  ready: boolean;
   login: (role: Role, name?: string) => void;
   logout: () => void;
   reset: () => void;
@@ -23,6 +24,7 @@ const DemoContext = createContext<{
 export function DemoProvider({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<DemoUser | null>(null);
   const [ready, setReady] = useState(false);
+  const [resetKey, setResetKey] = useState(0);
 
   useEffect(() => {
     const id = setTimeout(() => {
@@ -58,11 +60,14 @@ export function DemoProvider({ children }: { children: React.ReactNode }) {
   const reset = useCallback(() => {
     clearDemoStorage();
     setUser(null);
+    setResetKey((k) => k + 1);
   }, []);
 
-  if (!ready) return <div className="p-6 text-[#B3B3B3]">Loading…</div>;
-
-  return <DemoContext.Provider value={{ user, login, logout, reset }}>{children}</DemoContext.Provider>;
+  return (
+    <DemoContext.Provider value={{ user, ready, login, logout, reset }}>
+      <Fragment key={resetKey}>{children}</Fragment>
+    </DemoContext.Provider>
+  );
 }
 
 export function useDemo() {

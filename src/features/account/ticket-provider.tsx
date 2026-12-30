@@ -27,15 +27,6 @@ export function TicketProvider({ children }: { children: React.ReactNode }) {
 
   const addTicket = useCallback(
     (reg: Omit<Ticket, 'ticketNumber' | 'createdAt'>) => {
-      // Idempotensi: mencegah duplikasi transaksi tiket untuk user + event + tier yang sama setelah reload.
-      const existing = ticketsRef.current.find(
-        (t) =>
-          t.userId === reg.userId &&
-          t.eventId === reg.eventId &&
-          t.tierId === reg.tierId,
-      );
-      if (existing) return existing;
-
       const ticket: Ticket = {
         ...reg,
         ticketNumber: generateTicketNumber(),

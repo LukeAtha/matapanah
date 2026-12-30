@@ -31,12 +31,6 @@ export function OrderProvider({ children }: { children: React.ReactNode }) {
     (
       input: Omit<Order, 'orderNumber' | 'createdAt'> & { status?: OrderStatus },
     ) => {
-      // Idempotensi: mencegah duplikasi transaksi order untuk user + produk yang sama setelah reload.
-      const existing = ordersRef.current.find(
-        (o) => o.userId === input.userId && o.productId === input.productId,
-      );
-      if (existing) return existing;
-
       const order: Order = {
         ...input,
         orderNumber: generateOrderNumber(),
